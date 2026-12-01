@@ -1,16 +1,31 @@
-## Hi there 👋
+# Sanika Dhage
 
-<!--
-**sanika-dhage-445/sanika-dhage-445** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Developer | Software Engineer
 
-Here are some ideas to get you started:
+Passionate Java Developer with knowledge of Core Java, OOP, JDBC, SQL and MySQL. Currently learning Spring Boot and building backend development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+
+- Java
+- Spring Boot
+- JDBC
+- MySQL
+- HTML
+- CSS
+- JavaScript
+
+## 🚀 Projects
+
+- Banking Application
+- Employee Management System
+
+## 📜 Certifications
+
+- Java Full Stack Development – FirstBit Solutions
+- IBM AI Fundamentals – IBM SkillsBuild
+
+## 🤝 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/sanika-dhage-0815a427
+- GitHub: https://github.com/sanika-dhage-445
+- Email: sanikadhage445@gmail.com
